@@ -1,0 +1,15 @@
+# Publish the library, tests and Dart example without local build or IDE files.
+/*
+!/CHANGELOG.md
+!/LICENSE
+!/README.md
+!/pubspec.yaml
+!/analysis_options.yaml
+!/lib/
+!/test/
+!/example/
+/example/*
+!/example/lib/
+!/example/pubspec.yaml
+!/example/README.md
+*.pem
